@@ -1,0 +1,5 @@
+test_config.json
+.ssh/
+.bash_history
+.gitconfig
+.termux/
